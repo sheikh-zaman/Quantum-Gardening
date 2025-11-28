@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Gardening - Grow plants in multiple optimal states at once</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p class="mb-0">Grow plants in multiple optimal states at once.</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="d-flex align-items-center">
+                <div class="quantum-logo">
+                    <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="25" fill="#4CAF50" opacity="0.3"/>
+                        <path d="M30 10 L30 25 M30 35 L30 50" stroke="#4CAF50" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="30" cy="30" r="8" fill="#4CAF50"/>
+                        <path d="M20 20 Q30 15 40 20" stroke="#FF9800" stroke-width="2" fill="none" opacity="0.7"/>
+                        <path d="M20 40 Q30 45 40 40" stroke="#FF9800" stroke-width="2" fill="none" opacity="0.7"/>
+                    </svg>
+                </div>
+                <h1 class="ms-3 mb-0">Quantum Gardening</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="hero-title">Gardening at the Quantum Scale</h2>
+                    <p class="hero-subtitle">Harness the power of quantum superposition to optimize plant growth across multiple states simultaneously. Experience gardening like never before.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="growth-demo">
+                        <canvas id="growthCanvas" width="500" height="400"></canvas>
+                        <div class="demo-controls mt-3">
+                            <button class="btn btn-quantum" id="startSimulation">Start Quantum Growth</button>
+                            <button class="btn btn-quantum-outline" id="resetSimulation">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="40" cy="40" r="30" fill="#4CAF50" opacity="0.2"/>
+                                <path d="M40 15 L40 30 M40 50 L40 65" stroke="#4CAF50" stroke-width="4" stroke-linecap="round"/>
+                                <circle cx="40" cy="40" r="12" fill="#4CAF50"/>
+                                <circle cx="25" cy="25" r="3" fill="#FF9800" opacity="0.8">
+                                    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="55" cy="25" r="3" fill="#FF9800" opacity="0.8">
+                                    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="25" cy="55" r="3" fill="#FF9800" opacity="0.8">
+                                    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="1s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="55" cy="55" r="3" fill="#FF9800" opacity="0.8">
+                                    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="1.5s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        <h3>Probability-Based Planting</h3>
+                        <p>Plants exist in multiple growth states simultaneously, maximizing yield potential through quantum probability distributions.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="20" y="20" width="40" height="40" fill="#FF9800" opacity="0.2" rx="5"/>
+                                <path d="M30 35 L40 45 L50 35" stroke="#FF9800" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                <circle cx="40" cy="40" r="15" fill="none" stroke="#FF9800" stroke-width="2" stroke-dasharray="5,5">
+                                    <animate attributeName="stroke-dashoffset" values="0;20" dur="2s" repeatCount="indefinite"/>
+                                </circle>
+                                <path d="M25 40 L35 40 M45 40 L55 40" stroke="#FF9800" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Quantum Nutrient Delivery</h3>
+                        <p>Nutrients are delivered in quantum-entangled states, ensuring optimal absorption across all plant growth phases.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M40 10 L40 25 M40 35 L40 50" stroke="#4CAF50" stroke-width="4" stroke-linecap="round"/>
+                                <ellipse cx="40" cy="30" rx="12" ry="8" fill="#4CAF50" opacity="0.4"/>
+                                <path d="M20 50 Q40 60 60 50" stroke="#FF9800" stroke-width="3" fill="none"/>
+                                <circle cx="30" cy="45" r="4" fill="#FF9800" opacity="0.6">
+                                    <animate attributeName="r" values="4;6;4" dur="1.5s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="50" cy="45" r="4" fill="#FF9800" opacity="0.6">
+                                    <animate attributeName="r" values="4;6;4" dur="1.5s" begin="0.75s" repeatCount="indefinite"/>
+                                </circle>
+                            </svg>
+                        </div>
+                        <h3>Multi-State Harvesting</h3>
+                        <p>Harvest crops from multiple quantum states, accessing peak ripeness across parallel timelines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garden State Visualizer -->
+    <section class="visualizer">
+        <div class="container">
+            <h2 class="text-center mb-4">Quantum Garden State Visualizer</h2>
+            <div class="garden-grid" id="gardenGrid"></div>
+            <div class="text-center mt-4">
+                <p class="state-info">Observe plants in superposition across multiple growth states</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Bar -->
+    <footer class="bottom-bar">
+        <div class="container">
+            <p class="mb-0">© 2025 Quantum Gardening. Developed by <a href="https://rivertheme.com/" class="copyright-link" target="_blank" rel="noopener noreferrer">RiverTheme</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

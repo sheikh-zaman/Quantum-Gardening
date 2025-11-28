@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Quantum field background -->
+  <circle cx="32" cy="32" r="30" fill="#4E342E" opacity="0.8"/>
+  
+  <!-- Quantum probability waves -->
+  <circle cx="32" cy="32" r="25" fill="none" stroke="#4CAF50" stroke-width="1" opacity="0.4">
+    <animate attributeName="r" values="20;28;20" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#FF9800" stroke-width="1" opacity="0.4">
+    <animate attributeName="r" values="15;23;15" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Plant stem (quantum superposition - multiple states) -->
+  <line x1="32" y1="50" x2="32" y2="35" stroke="#4CAF50" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <line x1="30" y1="50" x2="30" y2="35" stroke="#4CAF50" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="34" y1="50" x2="34" y2="35" stroke="#4CAF50" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  
+  <!-- Plant leaves/flowers (quantum states) -->
+  <circle cx="26" cy="38" r="6" fill="#4CAF50" opacity="0.7">
+    <animate attributeName="opacity" values="0.5;0.9;0.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="38" cy="38" r="6" fill="#4CAF50" opacity="0.7">
+    <animate attributeName="opacity" values="0.5;0.9;0.5" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="32" cy="30" r="7" fill="#4CAF50" opacity="0.8">
+    <animate attributeName="r" values="6;8;6" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Quantum energy particles -->
+  <circle cx="24" cy="28" r="2" fill="#FF9800" opacity="0.8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="28" r="2" fill="#FF9800" opacity="0.8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" begin="0.75s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="28" cy="24" r="1.5" fill="#FF9800" opacity="0.8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" begin="0.25s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="36" cy="24" r="1.5" fill="#FF9800" opacity="0.8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Quantum entanglement lines -->
+  <path d="M26 38 Q32 35 38 38" stroke="#FF9800" stroke-width="1.5" fill="none" opacity="0.5">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="2s" repeatCount="indefinite"/>
+  </path>
+</svg>
+
